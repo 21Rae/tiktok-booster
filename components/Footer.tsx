@@ -15,9 +15,9 @@ const Footer: React.FC = () => {
               We help creators build legal, sustainable, and high-income affiliate systems on TikTok. No inventory, no ads, just strategic content.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition"><i className="fab fa-tiktok"></i></a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition"><i className="fab fa-instagram"></i></a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition"><i className="fab fa-twitter"></i></a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition" aria-label="TikTok"><i className="fab fa-tiktok"></i></a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition" aria-label="X (formerly Twitter)"><i className="fab fa-x-twitter"></i></a>
             </div>
           </div>
           

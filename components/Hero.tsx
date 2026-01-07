@@ -61,11 +61,18 @@ const Hero: React.FC = () => {
 
           <div className="relative">
             <div className="relative z-10 bg-white p-5 rounded-[3rem] shadow-[0_32px_64px_-16px_rgba(0,0,0,0.1)] border border-gray-100 rotate-2 hover:rotate-0 transition-transform duration-500">
-              <div className="rounded-[2.5rem] overflow-hidden aspect-[9/16] relative">
-                <img src="https://images.unsplash.com/photo-1611605698335-8b1569810432?auto=format&fit=crop&q=80&w=600&h=1067" alt="TikTok Creator" className="w-full h-full object-cover" />
+              <div className="rounded-[2.5rem] overflow-hidden aspect-[9/16] relative bg-black">
+                {/* Replaced video with the requested 3D TikTok icon image */}
+                <img 
+                  src="https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                  alt="TikTok Pro" 
+                  className="w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
                   <div className="flex items-center space-x-4 mb-6">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-pink-500 to-purple-500 flex items-center justify-center font-bold text-xl shadow-lg border border-white/20">S</div>
+                    <div className="w-12 h-12 rounded-2xl bg-black flex items-center justify-center text-white text-xl shadow-lg border border-white/20">
+                      <i className="fab fa-tiktok"></i>
+                    </div>
                     <div>
                       <div className="text-lg font-black tracking-tight">Sarah's Lifestyle</div>
                       <div className="text-sm font-medium opacity-80 flex items-center space-x-2">

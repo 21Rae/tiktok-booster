@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import Features from './components/Features';
 import InteractiveHookGen from './components/InteractiveHookGen';
 import Process from './components/Process';
+import VideoShowcase from './components/VideoShowcase';
 import Footer from './components/Footer';
 
 const App: React.FC = () => {
@@ -56,6 +57,8 @@ const App: React.FC = () => {
 
         <Features />
         
+        <VideoShowcase />
+
         {/* Comparison Section - Friendly Modern Cards */}
         <section className="py-24 bg-white relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
